@@ -1,0 +1,13 @@
+run/
+build/
+.venv/
+__pycache__/
+data/
+*.pyc
+results/amazon/
+results/marco/
+results/criteo/
+*.jsonl*
+*.parquet
+*.csv.gz
+criteo*.csv
